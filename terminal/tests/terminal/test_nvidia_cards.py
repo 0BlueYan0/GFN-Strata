@@ -379,7 +379,9 @@ class GeForceNowPc(unittest.TestCase):
                 mock.patch.object(ec, "_windows_adapters_cim", side_effect=AssertionError("PowerShell is not used")), \
                 mock.patch.object(setup, "out", return_value=""):
             self.assertEqual(ec.detect_backend({}), ("cuda", "display adapters"))
-            self.assertEqual(setup.gpus(), [{"index": 0, "name": "NVIDIA GeForce RTX 5080", "vram_gb": 48.0, "arch": "120", "driver": "621.14"}])
+            # memory.free comes from NVML too (#6662 asks nvidia-smi for it): the fake card has 1234 MiB free
+            self.assertEqual(setup.gpus(), [{"index": 0, "name": "NVIDIA GeForce RTX 5080", "vram_gb": 48.0, "arch": "120", "driver": "621.14",
+                                             "free_gb": 1234 / 1024.0}])
 
     def test_the_hardware_report_lists_that_card_only(self):
         import strata_mcp as M

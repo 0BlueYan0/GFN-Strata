@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT))
 import setup  # noqa: E402
 from strata_control import nvidia_cards  # noqa: E402
 
-FIELDS = "index,name,memory.total,compute_cap,driver_version".split(",")
+FIELDS = "index,name,memory.total,compute_cap,driver_version,memory.free".split(",")
 CARD = "0, NVIDIA GeForce RTX 5080, 49152, 12.0, 621.14\n"
 EXPECTED = [{"index": 0, "name": "NVIDIA GeForce RTX 5080", "vram_gb": 48.0, "arch": "120", "driver": "621.14"}]
 
@@ -65,7 +65,7 @@ class DisplayAndComputeMode(NvmlOn):
     def test_display_active(self):
         with mock.patch.object(setup, "out", return_value=""), mock.patch.object(nvidia_cards, "nvml_csv", return_value="Enabled\n") as nvml:
             self.assertTrue(setup.gpu_drives_display({"index": 1}))
-        nvml.assert_called_once_with(["display_active"], index=1)
+        nvml.assert_called_once_with(["display_active", "memory.used"], index=1)
         with mock.patch.object(setup, "out", return_value=""), mock.patch.object(nvidia_cards, "nvml_csv", return_value="Disabled\n"):
             self.assertFalse(setup.gpu_drives_display({"index": 0}))
         with mock.patch.object(setup, "out", return_value="Disabled\n"), mock.patch.object(nvidia_cards, "nvml_csv", return_value="Enabled\n") as nvml:
