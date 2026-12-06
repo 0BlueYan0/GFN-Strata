@@ -53,7 +53,7 @@ GeForce NOW 的連線是一台受到限制的 Windows 電腦：
 ## 在 GeForce NOW 安裝
 
 1. 開啟這個 repo 的 [Releases](https://github.com/0BlueYan0/GFN-Strata/releases)。
-2. 從最新版下載 `Strata-0.2.16-windows-x64-setup.exe`。它是 pre-release，安裝檔沒有簽章。
+2. 從最新版下載 `Strata-0.2.28-windows-x64-setup.exe`。它是 pre-release，安裝檔沒有簽章。
 3. 執行安裝程式。
 4. 開啟 Strata。App 會找到顯示卡，接著下載引擎與你選的模型。
 
@@ -70,10 +70,10 @@ GeForce NOW 的連線是一台受到限制的 Windows 電腦：
 
 <!-- 截圖位置，驗證狀態：GeForce NOW 上已載入模型的聊天畫面。建議檔名 gfn-chat-model-loaded.png（放在 gfn 媒體資料夾）。 -->
 
-**尚未在 GeForce NOW 驗證：** 0.2.16.3 新增的三項，也就是控制向量設定、App 內編輯設定檔、繁體中文介面。App 的資料在連線之間留著、超過 12 MiB 的 API 請求，也還沒在 GeForce NOW 驗證。
+**尚未在 GeForce NOW 驗證：** 0.2.16.3 新增的三項，也就是控制向量設定、App 內編輯設定檔、繁體中文介面。App 的資料在連線之間留著、超過 12 MiB 的 API 請求，以及帶進上游 0.2.17 到 0.2.28 改動的 0.2.28，也還沒在 GeForce NOW 驗證。
 
 任何地方都還沒測過：多張 NVIDIA 顯示卡的電腦、Linux、Mac。細節請看版本說明：
-[0.2.16.1](../release-notes-0.2.16.1.md) · [0.2.16.2](../release-notes-0.2.16.2.md)。
+[0.2.16.1](../release-notes-0.2.16.1.md) · [0.2.16.2](../release-notes-0.2.16.2.md) · [0.2.28](../release-notes-0.2.28.md)。
 
 ## 不在 GeForce NOW 上？
 

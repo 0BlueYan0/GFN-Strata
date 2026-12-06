@@ -54,7 +54,7 @@ In the original app this means no graphics card is detected, and a model that is
 ## Install on GeForce NOW
 
 1. Open this repository's [Releases](https://github.com/0BlueYan0/GFN-Strata/releases).
-2. Download `Strata-0.2.16-windows-x64-setup.exe` from the newest release. It is a pre-release and the installer is not signed.
+2. Download `Strata-0.2.28-windows-x64-setup.exe` from the newest release. It is a pre-release and the installer is not signed.
 3. Run the installer.
 4. Open Strata. The app finds the graphics card, then downloads the engine and the model you choose.
 
@@ -73,10 +73,11 @@ Seen working on a GeForce NOW session, on 2026-11-18:
 
 **Not yet tested on GeForce NOW:** the three things added in 0.2.16.3, which are the control vector settings, editing the
 settings file inside the app, and the Traditional Chinese interface. Also not yet tested there: keeping the app's data
-between sessions, and API requests larger than 12 MiB.
+between sessions, API requests larger than 12 MiB, and 0.2.28, which brings upstream's changes from 0.2.17 to
+0.2.28.
 
 Not tested anywhere: a PC with more than one NVIDIA card, Linux, and Mac. The release notes list the details:
-[0.2.16.1](docs/release-notes-0.2.16.1.md) · [0.2.16.2](docs/release-notes-0.2.16.2.md).
+[0.2.16.1](docs/release-notes-0.2.16.1.md) · [0.2.16.2](docs/release-notes-0.2.16.2.md) · [0.2.28](docs/release-notes-0.2.28.md).
 
 ## Not on GeForce NOW?
 
